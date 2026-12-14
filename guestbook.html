@@ -126,6 +126,23 @@
       color: #6f645b;
       font-style: italic;
     }
+    .review {
+      padding: 1.15rem 0;
+      border-top: 1px solid var(--soft);
+    }
+    .review:first-of-type {
+      padding-top: 0;
+      border-top: 0;
+    }
+    .review blockquote {
+      margin: 0 0 0.55rem;
+      font-size: 1.05rem;
+    }
+    .review-name {
+      margin: 0;
+      color: var(--sepia);
+      font-weight: bold;
+    }
     footer {
       text-align: center;
       padding: 2rem 1rem;
@@ -201,7 +218,13 @@
 
     <section class="reviews" aria-labelledby="reviews-title">
       <h2 id="reviews-title">Отзывы читателей</h2>
-      <p>«Автор, пиши еще.»</p>
+      <article class="review">
+        <blockquote>«Автор, пиши еще.»</blockquote>
+      </article>
+      <article class="review">
+        <blockquote>«Вы разорвали мне сердце... Изумительный слог, живые, объемные персонажи, превосходный уровень литературного таланта. А сердце разрывается от документальности вашего рассказа.»</blockquote>
+        <p class="review-name">Борис</p>
+      </article>
     </section>
   </main>
 
